@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/EEM-2025/static/css/main.10d0131d.css",
+    "main.js": "/EEM-2025/static/js/main.eb935286.js",
+    "static/js/453.f8bdef48.chunk.js": "/EEM-2025/static/js/453.f8bdef48.chunk.js",
+    "index.html": "/EEM-2025/index.html",
+    "static/media/en-US.cjs": "/EEM-2025/static/media/en-US.c3a6319ea4f219498e6f.cjs",
+    "main.10d0131d.css.map": "/EEM-2025/static/css/main.10d0131d.css.map",
+    "main.eb935286.js.map": "/EEM-2025/static/js/main.eb935286.js.map",
+    "453.f8bdef48.chunk.js.map": "/EEM-2025/static/js/453.f8bdef48.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.10d0131d.css",
+    "static/js/main.eb935286.js"
+  ]
+}
